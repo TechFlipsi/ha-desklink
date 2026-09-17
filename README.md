@@ -3,7 +3,7 @@
 
 > **What is HA DeskLink?** A free, open-source desktop application (GPL-3.0) that connects a computer to a Home Assistant instance in both directions: smart-home sensor values shown live in the tray and the computer's status pushed into Home Assistant. Development currently paused at v4.4.2 — resumes when more macOS users and testers join. Fully local, no browser, no cloud.
 
-🌐 **[Project homepage & downloads](https://techflipsi.github.io/ha-desklink/)**
+🌐 **[Project homepage & downloads](https://techflipsi.kirchweger.de/projekte/hadesklink.html)**
 
 [![Build](https://img.shields.io/github/actions/workflow/status/TechFlipsi/ha-desklink-mac/build.yml?branch=main&label=Build)](https://github.com/TechFlipsi/ha-desklink-mac/actions)
 [![Version](https://img.shields.io/github/v/release/TechFlipsi/ha-desklink-mac?label=Version)](https://github.com/TechFlipsi/ha-desklink-mac/releases/latest)
