@@ -8,8 +8,8 @@
 AppName={#AppName}
 AppVersion={#AppVersion}
 AppPublisher=Fabian Kirchweger
-AppPublisherURL=https://github.com/TechFlipsi/ha-desklink-windows
-AppSupportURL=https://github.com/TechFlipsi/ha-desklink-windows/issues
+AppPublisherURL=https://github.com/TechFlipsi/ha-desklink
+AppSupportURL=https://github.com/TechFlipsi/ha-desklink/issues
 DefaultDirName={autopf}\{#AppName}
 DefaultGroupName={#AppName}
 UninstallDisplayName={#AppName}

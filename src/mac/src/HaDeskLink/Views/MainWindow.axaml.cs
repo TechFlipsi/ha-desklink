@@ -380,7 +380,7 @@ public partial class MainWindow : Window
         {
             var btns = footerBtns.Children.OfType<Button>().ToList();
             if (btns.Count >= 1) btns[0].Click += (s, e) => OpenUrl("https://discord.gg/7G2SqpXpsC");
-            if (btns.Count >= 2) btns[1].Click += (s, e) => OpenUrl("https://github.com/TechFlipsi/ha-desklink-mac");
+            if (btns.Count >= 2) btns[1].Click += (s, e) => OpenUrl("https://github.com/TechFlipsi/ha-desklink");
         }
 
         // ── Status + Retry (bottom) ────────────────────────────

@@ -67,7 +67,7 @@ public partial class MainWindow : Window
         Wire("NavSettings", () => ShowSettingsView());
         Wire("NavRefresh", () => OnRefreshSensors());
         Wire("NavDiscord", () => OpenUrl("https://discord.com/invite/zHPhQ7EaqH"));
-        Wire("NavGitHub", () => OpenUrl("https://github.com/TechFlipsi/ha-desklink-linux"));
+        Wire("NavGitHub", () => OpenUrl("https://github.com/TechFlipsi/ha-desklink"));
 
         Loaded += OnLoaded;
         Closing += OnClosing;

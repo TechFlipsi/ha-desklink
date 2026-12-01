@@ -129,4 +129,4 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 
 ## ⚠️ HINWEIS
 Diese macOS-Version ist eine **Community Test Version** und wurde NICHT vom Entwickler getestet!
-Bitte teste und melde Bugs unter [Issues](https://github.com/TechFlipsi/ha-desklink-mac/issues).
+Bitte teste und melde Bugs unter [Issues](https://github.com/TechFlipsi/ha-desklink/issues).

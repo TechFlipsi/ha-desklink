@@ -1,9 +1,9 @@
 # HA DeskLink Linux v5.0.4
 
-[![Build](https://img.shields.io/github/actions/workflow/status/TechFlipsi/ha-desklink-linux/build.yml?branch=main&label=Build)](https://github.com/TechFlipsi/ha-desklink-linux/actions)
-[![Version](https://img.shields.io/github/v/release/TechFlipsi/ha-desklink-linux?label=Version)](https://github.com/TechFlipsi/ha-desklink-linux/releases/latest)
-[![License](https://img.shields.io/github/license/TechFlipsi/ha-desklink-linux?label=License)](https://github.com/TechFlipsi/ha-desklink-linux/LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/TechFlipsi/ha-desklink-linux/total?label=Downloads)](https://github.com/TechFlipsi/ha-desklink-linux/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/TechFlipsi/ha-desklink/build.yml?branch=main&label=Build)](https://github.com/TechFlipsi/ha-desklink/actions)
+[![Version](https://img.shields.io/github/v/release/TechFlipsi/ha-desklink?label=Version)](https://github.com/TechFlipsi/ha-desklink/releases/latest)
+[![License](https://img.shields.io/github/license/TechFlipsi/ha-desklink?label=License)](https://github.com/TechFlipsi/ha-desklink/LICENSE)
+[![Downloads](https://img.shields.io/github/downloads/TechFlipsi/ha-desklink/total?label=Downloads)](https://github.com/TechFlipsi/ha-desklink/releases)
 [![Discord](https://img.shields.io/discord/1496261911677894867?label=Discord)](https://discord.com/invite/zHPhQ7EaqH)
 
 ✅ **v5.0.4 – Stable Release** – Port of the Windows UI redesign (v5.0.1–v5.0.4): sidebar navigation, settings with descriptions, Quick Actions hotkeys, toast notifications with position/monitor, dark/light theme, XDG autostart.
@@ -52,7 +52,7 @@ MQTT is **optional** – HA DeskLink works without MQTT as usual.
 - For sensors: `lm-sensors` recommended (`sudo apt install lm-sensors`)
 
 ## Installation
-1. Download the latest `ha-desklink-linux-x64.tar.gz` from [Releases](https://github.com/TechFlipsi/ha-desklink-linux/releases/latest)
+1. Download the latest `ha-desklink-linux-x64.tar.gz` from [Releases](https://github.com/TechFlipsi/ha-desklink/releases/latest)
 2. Extract: `tar xzf ha-desklink-linux-x64.tar.gz`
 3. Run setup: `./ha-desklink --setup`
 4. Install as service:
@@ -167,10 +167,10 @@ This program is free software: you can redistribute it and/or modify it under th
 **Important:** If you modify or distribute this software, you MUST release your changes under the same GPL v3 license. Closed-source or proprietary use is NOT permitted.
 
 ## Windows Version
-See [ha-desklink-windows](https://github.com/TechFlipsi/ha-desklink-windows) for the Windows version (v5.0.x).
+See [ha-desklink-windows](https://github.com/TechFlipsi/ha-desklink) for the Windows version (v5.0.x).
 
 ## macOS Version
-See [ha-desklink-mac](https://github.com/TechFlipsi/ha-desklink-mac) – ⚠️ Community Test Version.
+See [ha-desklink-mac](https://github.com/TechFlipsi/ha-desklink) – ⚠️ Community Test Version.
 
 ## Community
 💬 [Discord](https://discord.com/invite/zHPhQ7EaqH) – Questions, Feedback, Help

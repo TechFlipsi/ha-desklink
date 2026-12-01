@@ -18,4 +18,4 @@ GPL v3 – siehe [LICENSE](LICENSE)
 
 ## ⚠️ WICHTIGER HINWEIS
 Diese macOS-Version wurde **NICHT vom Entwickler getestet** und ist auf **Community-Testing** angewiesen.
-Es gibt keine Mac-Hardware zum Testen. Bitte melde Bugs unter [Issues](https://github.com/TechFlipsi/ha-desklink-mac/issues).
+Es gibt keine Mac-Hardware zum Testen. Bitte melde Bugs unter [Issues](https://github.com/TechFlipsi/ha-desklink/issues).

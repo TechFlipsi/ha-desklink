@@ -39,7 +39,7 @@
 
 ### Installation
 
-1. Lade die neueste `HA_DeskLink_Setup_x.x.x.exe` von [GitHub Releases](https://github.com/TechFlipsi/ha-desklink-windows/releases/latest) herunter.
+1. Lade die neueste `HA_DeskLink_Setup_x.x.x.exe` von [GitHub Releases](https://github.com/TechFlipsi/ha-desklink/releases/latest) herunter.
 2. **Wichtig:** Mache einen **Rechtsklick** auf die heruntergeladene `.exe`-Datei und wähle **„Als Administrator ausführen"**.
    > ⚠️ Ein normaler Doppelklick oder das Warten auf die UAC-Anfrage führt zu einer Fehlermeldung – bitte direkt per Rechtsklick als Administrator starten.
 3. Der Installer (InnoSetup) installiert HA DeskLink nach `C:\Program Files\HA DeskLink\`.
@@ -1387,7 +1387,7 @@ Dieses Programm ist freie Software. Wenn du es modifizierst oder verteilst, **mu
 | **Benachrichtigungen erscheinen nicht** | 1. WebSocket-Verbindung prüfen (Tray-Icon zeigt Status)<br>2. Notification-Service prüfen: `notify.mobile_app_ha_desklink`<br>3. App läuft als Administrator? |
 | **Hotkeys funktionieren nicht** | 1. Andere App blockiert den globalen Hotkey<br>2. Hotkey-Konfiguration in Einstellungen prüfen<br>3. App als Administrator starten |
 | **MQTT verbindet nicht** | 1. Broker-Adresse und Port prüfen<br>2. Benutzername/Passwort prüfen<br>3. SSL-Option prüfen<br>4. Firewall: Port 1883 (oder konfigurierten Port) freigeben |
-| **Auto-Update schlägt fehl** | 1. Internetverbindung prüfen<br>2. GitHub erreichbar?<br>3. Manuell von [Releases](https://github.com/TechFlipsi/ha-desklink-windows/releases/latest) herunterladen und als Administrator installieren |
+| **Auto-Update schlägt fehl** | 1. Internetverbindung prüfen<br>2. GitHub erreichbar?<br>3. Manuell von [Releases](https://github.com/TechFlipsi/ha-desklink/releases/latest) herunterladen und als Administrator installieren |
 | **Dashboard (WebView2) lädt nicht** | 1. WebView2 Runtime installieren (wird automatisch angeboten)<br>2. HA URL korrekt? |
 | **App startet nicht automatisch** | 1. Einstellungen → Autostart aktiviert?<br>2. Task Scheduler: Task „HA_DeskLink" vorhanden? (`schtasks /query /tn "HA_DeskLink"`)<br>3. Registry: `HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run\HA_DeskLink` |
 
@@ -1422,7 +1422,7 @@ Wenn die App nicht mehr korrekt bei HA registriert ist (z.B. nach einem PC-Wechs
 ### Support
 
 - 💬 **Discord:** [discord.com/invite/zHPhQ7EaqH](https://discord.com/invite/zHPhQ7EaqH)
-- 🐛 **GitHub Issues:** [github.com/TechFlipsi/ha-desklink-windows/issues](https://github.com/TechFlipsi/ha-desklink-windows/issues)
+- 🐛 **GitHub Issues:** [github.com/TechFlipsi/ha-desklink/issues](https://github.com/TechFlipsi/ha-desklink/issues)
 
 ---
 

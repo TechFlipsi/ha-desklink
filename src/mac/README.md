@@ -5,10 +5,10 @@
 
 🌐 **[Project homepage & downloads](https://techflipsi.kirchweger.de/projekte/hadesklink.html)**
 
-[![Build](https://img.shields.io/github/actions/workflow/status/TechFlipsi/ha-desklink-mac/build.yml?branch=main&label=Build)](https://github.com/TechFlipsi/ha-desklink-mac/actions)
-[![Version](https://img.shields.io/github/v/release/TechFlipsi/ha-desklink-mac?label=Version)](https://github.com/TechFlipsi/ha-desklink-mac/releases/latest)
-[![License](https://img.shields.io/github/license/TechFlipsi/ha-desklink-mac?label=License)](https://github.com/TechFlipsi/ha-desklink-mac/LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/TechFlipsi/ha-desklink-mac/total?label=Downloads)](https://github.com/TechFlipsi/ha-desklink-mac/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/TechFlipsi/ha-desklink/build.yml?branch=main&label=Build)](https://github.com/TechFlipsi/ha-desklink/actions)
+[![Version](https://img.shields.io/github/v/release/TechFlipsi/ha-desklink?label=Version)](https://github.com/TechFlipsi/ha-desklink/releases/tag/v4.4.2)
+[![License](https://img.shields.io/github/license/TechFlipsi/ha-desklink?label=License)](https://github.com/TechFlipsi/ha-desklink/LICENSE)
+[![Downloads](https://img.shields.io/github/downloads/TechFlipsi/ha-desklink/total?label=Downloads)](https://github.com/TechFlipsi/ha-desklink/releases)
 [![Discord](https://img.shields.io/discord/1496261911677894867?label=Discord)](https://discord.gg/zHPhQ7EaqH)
 
 **Home Assistant Companion App für macOS**
@@ -19,11 +19,11 @@
 
 ## ⬇️ Download
 
-**[⬇️ Download HA DeskLink for macOS (.zip)](https://github.com/TechFlipsi/ha-desklink-mac/releases/latest)** — Apple Silicon (ARM64) & Intel (x64)
+**[⬇️ Download HA DeskLink for macOS (.zip)](https://github.com/TechFlipsi/ha-desklink/releases/tag/v4.4.2)** — Apple Silicon (ARM64) & Intel (x64)
 
 ⚠️ v4.4.2 ist der letzte Release – das Projekt ruht aktuell (keine Mac-Hardware zum Testen). Community-Beiträge sind willkommen!
 
-Alle Versionen: [Releases](https://github.com/TechFlipsi/ha-desklink-mac/releases)
+Alle Versionen: [Releases](https://github.com/TechFlipsi/ha-desklink/releases)
 
 <!-- SEO: home assistant macos desktop app, home assistant mac companion, hass macos, home assistant sensor monitor mac, smart home mac widget -->
 
@@ -34,7 +34,7 @@ Alle Versionen: [Releases](https://github.com/TechFlipsi/ha-desklink-mac/release
 ⚠️ **macOS-VERSION WIRD AKTUELL NICHT WEITERENTWICKELT** ⚠️
 
 Keine Mac-Hardware verfügbar · Keine Testperson gefunden · Community-Beiträge willkommen!
-Details siehe unten — [Discord](https://discord.gg/zHPhQ7EaqH) · [Issues](https://github.com/TechFlipsi/ha-desklink-mac/issues)
+Details siehe unten — [Discord](https://discord.gg/zHPhQ7EaqH) · [Issues](https://github.com/TechFlipsi/ha-desklink/issues)
 
 ---
 
@@ -49,7 +49,7 @@ Gründe:
 
 Die App wurde ursprünglich basierend auf der funktionierenden Windows-Version erstellt.
 Wenn du macOS nutzt und Interesse hast, die Version zu testen oder weiterzuentwickeln,
-melde dich gerne unter [Issues](https://github.com/TechFlipsi/ha-desklink-mac/issues)
+melde dich gerne unter [Issues](https://github.com/TechFlipsi/ha-desklink/issues)
 oder in unserem [Discord](https://discord.gg/zHPhQ7EaqH).
 
 Pull Requests sind willkommen — siehe [CONTRIBUTING.md](CONTRIBUTING.md).

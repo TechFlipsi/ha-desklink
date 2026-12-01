@@ -39,7 +39,7 @@
 
 ### Installation
 
-1. Download the latest `HA_DeskLink_Setup_x.x.x.exe` from [GitHub Releases](https://github.com/TechFlipsi/ha-desklink-windows/releases/latest).
+1. Download the latest `HA_DeskLink_Setup_x.x.x.exe` from [GitHub Releases](https://github.com/TechFlipsi/ha-desklink/releases/latest).
 2. **Important:** **Right-click** the downloaded `.exe` file and select **"Run as Administrator"**.
    > ⚠️ A normal double-click or waiting for the UAC prompt will result in an error – please start via right-click as Administrator.
 3. The installer (InnoSetup) installs HA DeskLink to `C:\Program Files\HA DeskLink\`.
@@ -1387,7 +1387,7 @@ This program is free software. If you modify or distribute it, you **must** rele
 | **Notifications don't appear** | 1. Check WebSocket connection (tray icon shows status)<br>2. Check notification service: `notify.mobile_app_ha_desklink`<br>3. App running as Administrator? |
 | **Hotkeys don't work** | 1. Another app is blocking the global hotkey<br>2. Check hotkey configuration in Settings<br>3. Run app as Administrator |
 | **MQTT won't connect** | 1. Check broker address and port<br>2. Check username/password<br>3. Check SSL option<br>4. Firewall: allow port 1883 (or configured port) |
-| **Auto-update fails** | 1. Check internet connection<br>2. GitHub accessible?<br>3. Download manually from [Releases](https://github.com/TechFlipsi/ha-desklink-windows/releases/latest) and install as Administrator |
+| **Auto-update fails** | 1. Check internet connection<br>2. GitHub accessible?<br>3. Download manually from [Releases](https://github.com/TechFlipsi/ha-desklink/releases/latest) and install as Administrator |
 | **Dashboard (WebView2) won't load** | 1. Install WebView2 Runtime (automatically offered)<br>2. HA URL correct? |
 | **App doesn't start automatically** | 1. Settings → Autostart enabled?<br>2. Task Scheduler: Task "HA_DeskLink" present? (`schtasks /query /tn "HA_DeskLink"`)<br>3. Registry: `HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run\HA_DeskLink` |
 
@@ -1422,7 +1422,7 @@ If the app is no longer properly registered with HA (e.g., after a PC change or 
 ### Support
 
 - 💬 **Discord:** [discord.com/invite/zHPhQ7EaqH](https://discord.com/invite/zHPhQ7EaqH)
-- 🐛 **GitHub Issues:** [github.com/TechFlipsi/ha-desklink-windows/issues](https://github.com/TechFlipsi/ha-desklink-windows/issues)
+- 🐛 **GitHub Issues:** [github.com/TechFlipsi/ha-desklink/issues](https://github.com/TechFlipsi/ha-desklink/issues)
 
 ---
 

@@ -5,10 +5,10 @@
 
 🌐 **[Project homepage & downloads](https://techflipsi.kirchweger.de/projekte/hadesklink.html)**
 
-[![Build](https://img.shields.io/github/actions/workflow/status/TechFlipsi/ha-desklink-windows/build.yml?branch=main&label=Build)](https://github.com/TechFlipsi/ha-desklink-windows/actions)
-[![Version](https://img.shields.io/github/v/release/TechFlipsi/ha-desklink-windows?label=Version)](https://github.com/TechFlipsi/ha-desklink-windows/releases/latest)
-[![License](https://img.shields.io/github/license/TechFlipsi/ha-desklink-windows?label=License)](https://github.com/TechFlipsi/ha-desklink-windows/LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/TechFlipsi/ha-desklink-windows/total?label=Downloads)](https://github.com/TechFlipsi/ha-desklink-windows/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/TechFlipsi/ha-desklink/build.yml?branch=main&label=Build)](https://github.com/TechFlipsi/ha-desklink/actions)
+[![Version](https://img.shields.io/github/v/release/TechFlipsi/ha-desklink?label=Version)](https://github.com/TechFlipsi/ha-desklink/releases/latest)
+[![License](https://img.shields.io/github/license/TechFlipsi/ha-desklink?label=License)](https://github.com/TechFlipsi/ha-desklink/LICENSE)
+[![Downloads](https://img.shields.io/github/downloads/TechFlipsi/ha-desklink/total?label=Downloads)](https://github.com/TechFlipsi/ha-desklink/releases)
 [![Discord](https://img.shields.io/discord/1496261911677894867?label=Discord)](https://discord.com/invite/zHPhQ7EaqH)
 
 **Windows Companion App für Home Assistant** – nativ, schnell, zuverlässig.
@@ -19,9 +19,9 @@
 
 ## ⬇️ Download
 
-**[⬇️ Download HA DeskLink for Windows (.exe)](https://github.com/TechFlipsi/ha-desklink-windows/releases/latest)** — Installer für Windows 10/11
+**[⬇️ Download HA DeskLink for Windows (.exe)](https://github.com/TechFlipsi/ha-desklink/releases/latest)** — Installer für Windows 10/11
 
-Alle Versionen: [Releases](https://github.com/TechFlipsi/ha-desklink-windows/releases)
+Alle Versionen: [Releases](https://github.com/TechFlipsi/ha-desklink/releases)
 
 <!-- SEO: home assistant desktop app, home assistant windows companion, hass desktop, home assistant sensor monitor, smart home desktop widget -->
 
@@ -75,7 +75,7 @@ MQTT ist **optional** – HA DeskLink funktioniert auch ohne MQTT wie gewohnt we
 - **Keine Defender-Warnung mehr!** – Ab v4.0: komplett treiberlos, kein WinRing0
 
 ## Installation
-1. Neueste `HA_DeskLink_Setup_x.x.x.exe` von [Releases](https://github.com/TechFlipsi/ha-desklink-windows/releases/latest) herunterladen
+1. Neueste `HA_DeskLink_Setup_x.x.x.exe` von [Releases](https://github.com/TechFlipsi/ha-desklink/releases/latest) herunterladen
 2. Die `HA_DeskLink_Setup_x.x.x.exe` herunterladen, dann im Download-Ordner **Rechtsklick → „Als Administrator ausführen“** wählen. ⚠️ Ein normaler Doppelklick oder das Warten auf die UAC-Anfrage führt zu einer Fehlermeldung – bitte direkt per Rechtsklick als Administrator starten.
 3. HA URL + Long-Lived Token eingeben
 4. Fertig! 🎉
@@ -300,7 +300,7 @@ This program is free software: you can redistribute it and/or modify it under th
 **Important:** If you modify or distribute this software, you MUST release your changes under the same GPL v3 license. Closed-source or proprietary use is NOT permitted.
 
 ## macOS-Version
-Es gibt jetzt eine macOS-Version von HA DeskLink! 🎉 Siehe [ha-desklink-mac](https://github.com/TechFlipsi/ha-desklink-mac) – ⚠️ Community Test Version, nicht vom Entwickler getestet.
+macOS: eigene Version im selben Repo – [src/mac](https://github.com/TechFlipsi/ha-desklink/tree/main/src/mac). Entwicklung pausiert bei v4.4.2 (zu wenig Mac-Hardware und Tester).
 
 ## Community
 💬 [Discord](https://discord.com/invite/zHPhQ7EaqH) – Fragen, Feedback, Hilfe

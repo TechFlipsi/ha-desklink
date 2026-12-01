@@ -23,7 +23,7 @@ Die Architektur, Implementierung und das Debugging wurden maßgeblich durch KI-U
 - **Englisch**: KI-übersetzt aus dem Deutschen
 
 ## Mitwirkende
-Wir suchen immer noch Verstärkung – besonders Mac-Tester für die macOS-Version! Siehe [Issue #1](https://github.com/TechFlipsi/ha-desklink-linux/issues/1).
+Wir suchen immer noch Verstärkung – besonders Mac-Tester für die macOS-Version! Siehe [Issue #1](https://github.com/TechFlipsi/ha-desklink/issues/1).
 
 ## Community
 💬 [Discord](https://discord.com/invite/zHPhQ7EaqH) – Fragen, Feedback, Hilfe

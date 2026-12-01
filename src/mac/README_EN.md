@@ -1,9 +1,9 @@
 # HA DeskLink macOS v5.0.0
 
-[![Build](https://img.shields.io/github/actions/workflow/status/TechFlipsi/ha-desklink-mac/build.yml?branch=main&label=Build)](https://github.com/TechFlipsi/ha-desklink-mac/actions)
-[![Version](https://img.shields.io/github/v/release/TechFlipsi/ha-desklink-mac?label=Version)](https://github.com/TechFlipsi/ha-desklink-mac/releases/latest)
-[![License](https://img.shields.io/github/license/TechFlipsi/ha-desklink-mac?label=License)](https://github.com/TechFlipsi/ha-desklink-mac/LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/TechFlipsi/ha-desklink-mac/total?label=Downloads)](https://github.com/TechFlipsi/ha-desklink-mac/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/TechFlipsi/ha-desklink/build.yml?branch=main&label=Build)](https://github.com/TechFlipsi/ha-desklink/actions)
+[![Version](https://img.shields.io/github/v/release/TechFlipsi/ha-desklink?label=Version)](https://github.com/TechFlipsi/ha-desklink/releases/tag/v4.4.2)
+[![License](https://img.shields.io/github/license/TechFlipsi/ha-desklink?label=License)](https://github.com/TechFlipsi/ha-desklink/LICENSE)
+[![Downloads](https://img.shields.io/github/downloads/TechFlipsi/ha-desklink/total?label=Downloads)](https://github.com/TechFlipsi/ha-desklink/releases)
 [![Discord](https://img.shields.io/discord/1496261911677894867?label=Discord)](https://discord.gg/zHPhQ7EaqH)
 
 **Home Assistant Companion App for macOS**
@@ -15,7 +15,7 @@
 ⚠️ **COMMUNITY TEST VERSION – NOT TESTED BY THE DEVELOPER!** ⚠️
 
 This version was created without Mac hardware and relies on **community testing**.
-Please report bugs at [Issues](https://github.com/TechFlipsi/ha-desklink-mac/issues).
+Please report bugs at [Issues](https://github.com/TechFlipsi/ha-desklink/issues).
 
 ---
 
@@ -105,7 +105,7 @@ The CPU temperature is attempted in this order:
 
 ## Installation
 
-1. Download `.dmg` from [Releases](https://github.com/TechFlipsi/ha-desklink-mac/releases/latest)
+1. Download `.dmg` from [Releases](https://github.com/TechFlipsi/ha-desklink/releases/tag/v4.4.2)
 2. Drag app to Applications folder
 3. On first start: enter HA URL + Token
 

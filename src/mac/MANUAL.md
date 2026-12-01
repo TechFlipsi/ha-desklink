@@ -103,13 +103,13 @@ HASS.Agent ist ein großartiges Projekt – aber es erfordert **MQTT** und eine 
 3. Einrichtung folgt automatisch
 
 ### Linux
-1. `ha-desklink-linux-x64.tar.gz` von [Releases](https://github.com/TechFlipsi/ha-desklink-linux/releases/latest) herunterladen
+1. `ha-desklink-linux-x64.tar.gz` von [Releases](https://github.com/TechFlipsi/ha-desklink/releases/latest) herunterladen
 2. `tar xzf ha-desklink-linux-x64.tar.gz`
 3. `./ha-desklink --setup`
 4. Als Service: `sudo cp ha-desklink.service /etc/systemd/system/ && sudo systemctl enable --now ha-desklink`
 
 ### macOS
-1. `.dmg` von [Releases](https://github.com/TechFlipsi/ha-desklink-mac/releases/latest) herunterladen
+1. `.zip` von [Releases](https://github.com/TechFlipsi/ha-desklink/releases/tag/v4.4.2) herunterladen
 2. App in Programme-Ordner ziehen
 3. Beim ersten Start: HA URL + Token eingeben
 
@@ -464,13 +464,13 @@ HASS.Agent is a great project – but it requires **MQTT** and a **separate inte
 3. Setup follows automatically
 
 **Linux:**
-1. Download `ha-desklink-linux-x64.tar.gz` from [Releases](https://github.com/TechFlipsi/ha-desklink-linux/releases/latest)
+1. Download `ha-desklink-linux-x64.tar.gz` from [Releases](https://github.com/TechFlipsi/ha-desklink/releases/latest)
 2. `tar xzf ha-desklink-linux-x64.tar.gz`
 3. `./ha-desklink --setup`
 4. As service: `sudo cp ha-desklink.service /etc/systemd/system/ && sudo systemctl enable --now ha-desklink`
 
 **macOS:**
-1. Download `.dmg` from [Releases](https://github.com/TechFlipsi/ha-desklink-mac/releases/latest)
+1. Download `.zip` from [Releases](https://github.com/TechFlipsi/ha-desklink/releases/tag/v4.4.2)
 2. Drag app to Applications folder
 3. On first launch: enter HA URL + Token
 > ⚠️ macOS = Community Test – not tested by the developer

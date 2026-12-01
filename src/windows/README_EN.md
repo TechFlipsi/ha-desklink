@@ -1,9 +1,9 @@
 # HA DeskLink v5.0
 
-[![Build](https://img.shields.io/github/actions/workflow/status/TechFlipsi/ha-desklink-windows/build.yml?branch=main&label=Build)](https://github.com/TechFlipsi/ha-desklink-windows/actions)
-[![Version](https://img.shields.io/github/v/release/TechFlipsi/ha-desklink-windows?label=Version)](https://github.com/TechFlipsi/ha-desklink-windows/releases/latest)
-[![License](https://img.shields.io/github/license/TechFlipsi/ha-desklink-windows?label=License)](https://github.com/TechFlipsi/ha-desklink-windows/LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/TechFlipsi/ha-desklink-windows/total?label=Downloads)](https://github.com/TechFlipsi/ha-desklink-windows/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/TechFlipsi/ha-desklink/build.yml?branch=main&label=Build)](https://github.com/TechFlipsi/ha-desklink/actions)
+[![Version](https://img.shields.io/github/v/release/TechFlipsi/ha-desklink?label=Version)](https://github.com/TechFlipsi/ha-desklink/releases/latest)
+[![License](https://img.shields.io/github/license/TechFlipsi/ha-desklink?label=License)](https://github.com/TechFlipsi/ha-desklink/LICENSE)
+[![Downloads](https://img.shields.io/github/downloads/TechFlipsi/ha-desklink/total?label=Downloads)](https://github.com/TechFlipsi/ha-desklink/releases)
 [![Discord](https://img.shields.io/discord/1496261911677894867?label=Discord)](https://discord.com/invite/zHPhQ7EaqH)
 
 **Windows Companion App for Home Assistant** – native, fast, reliable.
@@ -59,7 +59,7 @@ MQTT is **optional** – HA DeskLink works without MQTT as usual.
 - No .NET Runtime required – everything included in the installer
 
 ## Installation
-1. Download the latest `HA_DeskLink_Setup_x.x.x.exe` from [Releases](https://github.com/TechFlipsi/ha-desklink-windows/releases/latest)
+1. Download the latest `HA_DeskLink_Setup_x.x.x.exe` from [Releases](https://github.com/TechFlipsi/ha-desklink/releases/latest)
 2. **Right-click → "Run as Administrator"** ⚠️ A normal double-click or waiting for UAC will cause an error – please start directly via right-click as administrator.
 3. Enter HA URL + Long-Lived Token
 4. Done! 🎉
@@ -257,7 +257,7 @@ This program is free software: you can redistribute it and/or modify it under th
 **Important:** If you modify or distribute this software, you MUST release your changes under the same GPL v3 license. Closed-source or proprietary use is NOT permitted.
 
 ## macOS Version
-There is now a macOS version of HA DeskLink! 🎉 See [ha-desklink-mac](https://github.com/TechFlipsi/ha-desklink-mac) – ⚠️ Community Test Version, not tested by the developer.
+macOS: its own version lives in the same repo – [src/mac](https://github.com/TechFlipsi/ha-desklink/tree/main/src/mac). Development paused at v4.4.2 (no Mac hardware, too few testers).
 
 ## Community
 💬 [Discord](https://discord.com/invite/zHPhQ7EaqH) – Questions, Feedback, Help

@@ -5,10 +5,10 @@
 
 🌐 **[Project homepage & downloads](https://techflipsi.kirchweger.de/projekte/hadesklink.html)**
 
-[![Build](https://img.shields.io/github/actions/workflow/status/TechFlipsi/ha-desklink-linux/build.yml?branch=main&label=Build)](https://github.com/TechFlipsi/ha-desklink-linux/actions)
-[![Version](https://img.shields.io/github/v/release/TechFlipsi/ha-desklink-linux?label=Version)](https://github.com/TechFlipsi/ha-desklink-linux/releases/latest)
-[![License](https://img.shields.io/github/license/TechFlipsi/ha-desklink-linux?label=License)](https://github.com/TechFlipsi/ha-desklink-linux/LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/TechFlipsi/ha-desklink-linux/total?label=Downloads)](https://github.com/TechFlipsi/ha-desklink-linux/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/TechFlipsi/ha-desklink/build.yml?branch=main&label=Build)](https://github.com/TechFlipsi/ha-desklink/actions)
+[![Version](https://img.shields.io/github/v/release/TechFlipsi/ha-desklink?label=Version)](https://github.com/TechFlipsi/ha-desklink/releases/latest)
+[![License](https://img.shields.io/github/license/TechFlipsi/ha-desklink?label=License)](https://github.com/TechFlipsi/ha-desklink/LICENSE)
+[![Downloads](https://img.shields.io/github/downloads/TechFlipsi/ha-desklink/total?label=Downloads)](https://github.com/TechFlipsi/ha-desklink/releases)
 [![Discord](https://img.shields.io/discord/1496261911677894867?label=Discord)](https://discord.com/invite/zHPhQ7EaqH)
 
 ✅ **v5.0.4 – Stabiles Release** – Port des Windows-UI-Redesigns (v5.0.1–v5.0.4): Sidebar-Navigation, Einstellungen mit Erklärungstexten, Quick Actions Hotkeys, Toast-Benachrichtigungen mit Position/Monitor, Dark/Light-Theme, XDG-Autostart.
@@ -19,9 +19,9 @@
 
 ## ⬇️ Download
 
-**[⬇️ Download HA DeskLink for Linux (.tar.gz)](https://github.com/TechFlipsi/ha-desklink-linux/releases/latest)** — x64 & ARM64, systemd daemon, XDG-Autostart
+**[⬇️ Download HA DeskLink for Linux (.tar.gz)](https://github.com/TechFlipsi/ha-desklink/releases/latest)** — x64 & ARM64, systemd daemon, XDG-Autostart
 
-Alle Versionen: [Releases](https://github.com/TechFlipsi/ha-desklink-linux/releases)
+Alle Versionen: [Releases](https://github.com/TechFlipsi/ha-desklink/releases)
 
 > 🔍 **Suchst du einen Home Assistant Desktop-Companion für Linux?** HA DeskLink verbindet deinen Linux-PC direkt mit Home Assistant – Sensordaten, Systemstatus und Steuerelemente live. Kein Browser nötig.
 
@@ -70,7 +70,7 @@ MQTT ist **optional** – HA DeskLink funktioniert auch ohne MQTT wie gewohnt we
 - Für Sensoren: `lm-sensors` empfohlen (`sudo apt install lm-sensors`)
 
 ## Installation
-1. Neueste `ha-desklink-linux-x64.tar.gz` von [Releases](https://github.com/TechFlipsi/ha-desklink-linux/releases/latest) herunterladen
+1. Neueste `ha-desklink-linux-x64.tar.gz` von [Releases](https://github.com/TechFlipsi/ha-desklink/releases/latest) herunterladen
 2. Entpacken: `tar xzf ha-desklink-linux-x64.tar.gz`
 3. Setup ausführen: `./ha-desklink --setup`
 4. Als Service installieren:
@@ -181,10 +181,10 @@ This program is free software: you can redistribute it and/or modify it under th
 **Important:** If you modify or distribute this software, you MUST release your changes under the same GPL v3 license. Closed-source or proprietary use is NOT permitted. – Copyright © 2026 Fabian Kirchweger
 
 ## Windows-Version
-Siehe [ha-desklink-windows](https://github.com/TechFlipsi/ha-desklink-windows) für die Windows-Version (v5.0.x).
+Siehe [ha-desklink-windows](https://github.com/TechFlipsi/ha-desklink) für die Windows-Version (v5.0.x).
 
 ## macOS-Version
-Es gibt jetzt eine macOS-Version von HA DeskLink! 🎉 Siehe [ha-desklink-mac](https://github.com/TechFlipsi/ha-desklink-mac) – ⚠️ Community Test Version, nicht vom Entwickler getestet.
+macOS: eigene Version im selben Repo – [src/mac](https://github.com/TechFlipsi/ha-desklink/tree/main/src/mac). Entwicklung pausiert bei v4.4.2 (zu wenig Mac-Hardware und Tester).
 
 ## Community
 💬 [Discord](https://discord.com/invite/zHPhQ7EaqH) – Fragen, Feedback, Hilfe
