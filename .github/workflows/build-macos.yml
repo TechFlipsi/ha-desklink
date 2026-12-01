@@ -1,0 +1,63 @@
+name: Build HA DeskLink macOS
+
+on:
+  workflow_dispatch:
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Read version
+        id: version
+        shell: bash
+        run: echo "VERSION=$(cat src/mac/VERSION)" >> $GITHUB_OUTPUT
+
+      - name: Publish ARM64
+        run: |
+          dotnet publish src/mac/src/HaDeskLink -c Release -r osx-arm64 --self-contained -o publish-arm64
+
+      - name: Publish x64
+        run: |
+          dotnet publish src/mac/src/HaDeskLink -c Release -r osx-x64 --self-contained -o publish-x64
+
+      - name: Create ARM64 archive
+        run: |
+          cd publish-arm64
+          zip -r ../HA_DeskLink_macOS_ARM64.zip .
+          cd ..
+
+      - name: Create x64 archive
+        run: |
+          cd publish-x64
+          zip -r ../HA_DeskLink_macOS_x64.zip .
+          cd ..
+
+      - name: Upload ARM64 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: HA-DeskLink-macOS-ARM64
+          path: HA_DeskLink_macOS_ARM64.zip
+
+      - name: Upload x64 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: HA-DeskLink-macOS-x64
+          path: HA_DeskLink_macOS_x64.zip
+
+      - name: Status note
+        shell: bash
+        run: |
+          echo "macOS development is PAUSED at v${{ steps.version.outputs.VERSION }} — this build is artifact-only (no release), dispatch-triggered. Development resumes with more macOS testers."
