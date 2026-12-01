@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ha-desklink</AssemblyName>
+    <RootNamespace>HaDeskLink</RootNamespace>
+    <!-- SSOT: Version kommt aus der VERSION-Datei im Repo-Root (gleiche Quelle wie CI + App-Laufzeit) -->
+    <Version Condition="Exists('$(MSBuildThisFileDirectory)..\..\VERSION')">$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)..\..\VERSION').Trim())</Version>
+    <Nullable>enable</Nullable>
+    <ApplicationIcon>Assets/icon.ico</ApplicationIcon>
+    <DefineConstants>LINUX</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="11.3.1" />
+    <PackageReference Include="Avalonia.Desktop" Version="11.3.1" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.1" />
+    <PackageReference Include="Avalonia.Controls.DataGrid" Version="11.3.1" />
+    <PackageReference Include="Noise.NET" Version="1.0.0" />
+    <PackageReference Include="WebView.Avalonia.Cross" Version="11.3.1" />
+    <PackageReference Include="WebView.Avalonia.Linux.Cross" Version="11.3.1" />
+    <PackageReference Include="WebView.Avalonia.Desktop.Cross" Version="11.3.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+    <PackageReference Include="MQTTnet" Version="4.3.7.1207" />
+    <PackageReference Include="MQTTnet.Extensions.ManagedClient" Version="4.3.7.1207" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="VERSION" CopyToOutputDirectory="PreserveNewest" />
+    <AvaloniaResource Include="Assets/icon.png" />
+    <AvaloniaResource Include="Assets/icon-tray.png" />
+    <None Include="Lang/*.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,140 @@
+name: Build HA DeskLink Linux
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runtime: linux-x64
+            artifact: ha-desklink-linux-x64
+          - runtime: linux-arm64
+            artifact: ha-desklink-linux-arm64
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Guard — tag must match VERSION file
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          FILE_VER="$(tr -d '[:space:]' < VERSION)"
+          TAG_VER="${GITHUB_REF#refs/tags/v}"
+          if [ "$FILE_VER" != "$TAG_VER" ]; then
+            echo "::error::Tag v$TAG_VER stimmt NICHT mit VERSION-Datei ($FILE_VER) überein — erst VERSION bumpen, dann taggen!"
+            exit 1
+          fi
+          echo "Guard OK: tag v$TAG_VER == VERSION $FILE_VER"
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev
+
+      - name: Publish
+        run: |
+          dotnet publish src/HaDeskLink -c Release -r ${{ matrix.runtime }} --self-contained -o publish
+
+      - name: Create archive
+        run: |
+          cp VERSION publish/
+          cp ha-desklink.service publish/
+          cp ha-desklink.desktop publish/
+          tar czf ${{ matrix.artifact }}.tar.gz -C publish .
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact }}
+          path: ${{ matrix.artifact }}.tar.gz
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    if: startsWith(github.ref, 'refs/tags/v')
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Read version
+        id: version
+        run: echo "VERSION=$(cat VERSION)" >> $GITHUB_OUTPUT
+
+      - name: Download artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: dist/
+
+      - name: Extract release notes from CHANGELOG
+        run: |
+          VERSION="${{ steps.version.outputs.VERSION }}"
+          {
+            echo "# HA DeskLink Linux v${VERSION}"
+            echo ""
+            awk -v ver="## [v${VERSION}]" 'index($0, ver)==1 {found=1; next} found && /^## \[/ {exit} found {print}' CHANGELOG.md
+            echo ""
+            echo "## Installation"
+            echo ""
+            echo '```bash'
+            echo "tar xzf ha-desklink-linux-x64.tar.gz"
+            echo "./ha-desklink --setup"
+            echo "sudo cp ha-desklink /usr/local/bin/"
+            echo "sudo cp ha-desklink.service /etc/systemd/system/"
+            echo "sudo systemctl daemon-reload"
+            echo "sudo systemctl enable --now ha-desklink"
+            echo '```'
+            echo ""
+            echo "**Dependencies:** \`sudo apt install libwebkit2gtk-4.1-dev libgtk-3-dev\`"
+            echo ""
+            echo "**ARM64 (Raspberry Pi etc.):** \`ha-desklink-linux-arm64.tar.gz\`"
+          } > release_notes.md
+          cat release_notes.md
+
+      - name: Delete existing release if present
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF#refs/tags/}"
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            echo "Deleting existing release for tag $TAG"
+            gh release delete "$TAG" --yes --cleanup-tag || true
+          fi
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          fail_on_unmatched_files: true
+          files: dist/**/*.tar.gz
+          body_path: release_notes.md
+          generate_release_notes: false
+          prerelease: false
+
+      - name: Discord Release Notification
+        if: always()
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: |
+          VERSION="${{ steps.version.outputs.VERSION }}"
+          curl -s -X POST -H "Content-Type: application/json" "$DISCORD_WEBHOOK" \
+            -d "{\"username\":\"HA DeskLink Release\",\"embeds\":[{\"title\":\"🐧 HA DeskLink Linux v${VERSION}\",\"color\":15158332,\"description\":\"Neue Version verfügbar!\",\"fields\":[{\"name\":\"📦 Download\",\"value\":\"[GitHub Release](https://github.com/TechFlipsi/ha-desklink-linux/releases/latest)\"},{\"name\":\"💬 Discord\",\"value\":\"[Join Server](https://discord.gg/HnCZY54U7)\"}]}]}"
