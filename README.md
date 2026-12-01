@@ -40,8 +40,7 @@ Melde dich: [Tester-Issue #1](https://github.com/TechFlipsi/ha-desklink/issues/1
 ## 🏗️ Repo-Struktur
 
 ```
-ha-desklink/
-├── docs/          Landing Page (GitHub Pages)
+ha-desklink/       Landing Page im Root (GitHub Pages: index.html, Impressum, Datenschutz)
 ├── src/windows/   Windows-App (C#/.NET, Inno-Setup-Installer)
 ├── src/linux/     Linux-App (C#/.NET, systemd + XDG)
 ├── src/mac/       macOS-App (C#/.NET, pausiert bei v4.4.2)
